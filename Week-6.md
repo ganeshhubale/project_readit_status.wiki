@@ -18,4 +18,7 @@ Date: 20/10/2017 to 26/10/2017
        
    * link: https://github.com/ganeshhubale/python_programs
 
-
+* Use GitHub wiki to maitain project activity status report weekly
+  * Status: Done
+   
+  * link: https://github.com/ganeshhubale/project_readit_status/wiki/
