@@ -1,5 +1,5 @@
 ## Week 6
-> Date: 20/10/2017 to 26/10/2017
+Date: 20/10/2017 to 26/10/2017
 
 ## Tasks Assigned
 
