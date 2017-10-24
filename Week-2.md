@@ -1,5 +1,5 @@
 ## Week 2 
-> Date: 22/09/2017 to 28/09/2017
+Date: 22/09/2017 to 28/09/2017
 
 ## Tasks Assigned
 
