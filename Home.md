@@ -3,6 +3,7 @@
 Project Name: Readit 
 
 Red Hat Mentors: Chandan Kumar, Amol Kahat
+
 Academic Mentor:  Mrs. Savita Patil
 
 Group No.: 04
