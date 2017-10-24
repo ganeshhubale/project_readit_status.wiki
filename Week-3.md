@@ -7,13 +7,13 @@
 ## Tasks Assigned
 
 * Create static page blog using pelican
-> Satus: Done
+   * Satus: Done
 
-> link: https://ganeshhubale.github.io
+   * link: https://ganeshhubale.github.io
 
 * Write posts on git
-> Status: Done
+   * Status: Done
 
-> link: https://ganeshhubale.github.io/category/git.html 
+   * link: https://ganeshhubale.github.io/category/git.html 
 
 
