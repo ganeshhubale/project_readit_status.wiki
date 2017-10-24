@@ -1,5 +1,5 @@
 ## Week 5
-> Date: 13/10/2017 to 19/10/2017
+Date: 13/10/2017 to 19/10/2017
 
 ## Tasks Assigned
 
