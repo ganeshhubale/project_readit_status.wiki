@@ -11,5 +11,5 @@
 * Write posts on irc communication
 > Status: Done
 
-> https://ganeshhubale.github.io/category/irc.html
+> link: https://ganeshhubale.github.io/category/irc.html
 
