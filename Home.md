@@ -1,8 +1,8 @@
-## Universityoutreach-pune Project 2017-18
+## Red Hat Universityoutreach-pune Project 2017-18
 
-Project Name: Readit 
+Project Name: Readit-command line tool 
 
-Red Hat Mentors: Chandan Kumar, Amol Kahat
+Red Hat Mentors: Mr. Chandan Kumar, Mr. Amol Kahat
 
 Academic Mentor:  Mrs. Savita Patil
 
