@@ -1,5 +1,5 @@
 ## Week 1
-> Date: 15/09/2017 to 22/09/2017
+> Date: 15/09/2017 to 21/09/2017
 
 ## First Interaction
 Date: 15/09/2017
