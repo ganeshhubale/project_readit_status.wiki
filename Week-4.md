@@ -3,10 +3,12 @@
 
 ## Tasks Assigned
 
-* Write posts on git
-> Status: Done
+* Learn Python by using pym book
+> Status: In Progress
 
-> link: https://ganeshhubale.github.io/category/git.html 
+> learning python and pushing each and every program practised on GitHub repository
+
+> link: https://github.com/ganeshhubale/python_programs
 
 * Write posts on irc communication
 > Status: Done
