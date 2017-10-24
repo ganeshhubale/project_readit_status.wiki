@@ -1,4 +1,4 @@
-## University-outreach Project 2017-18
+## Universityoutreach-pune Project 2017-18
 
 Project Name: Readit 
 
