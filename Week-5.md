@@ -4,16 +4,19 @@
 ## Tasks Assigned
 
 * Learn Python by using Python for you and me book
-> Status: In Progress
+   * Status: In Progress
 
-> Created game of sticks using python3
+   * Created game of sticks using python3
 
-> link: https://github.com/ganeshhubale/game_of_sticks
+   * link: https://github.com/ganeshhubale/game_of_sticks
 
-> Learned topics:
-+ Data Structures
-       
+   * Learned topics from book:
+      + Data Structures
+         + Lists
+         + Tuples
+         + Sets
+         + Dictionaries
 
-> link: https://github.com/ganeshhubale/python_programs
+   * link: https://github.com/ganeshhubale/python_programs
 
 
