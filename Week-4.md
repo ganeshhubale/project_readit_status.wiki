@@ -1,5 +1,5 @@
 ## Week 4
-> Date: 06/10/2017 to 12/10/2017
+Date: 06/10/2017 to 12/10/2017
 
 ## Tasks Assigned
 
