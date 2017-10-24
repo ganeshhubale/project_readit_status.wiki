@@ -6,7 +6,13 @@
 * Learn Python by using Python for you and me book
 > Status: In Progress
 
-> learning python and pushing each and every program practised on GitHub repository
+> Created game of sticks using python3
+
+> link: https://github.com/ganeshhubale/game_of_sticks
+
+> Learned topics:
++ Data Structures
+       
 
 > link: https://github.com/ganeshhubale/python_programs
 
