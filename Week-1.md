@@ -7,16 +7,16 @@ Date: 15/09/2017
 ## Tasks Assigned
 
 * Create your own blog and post whatever you are learning day by day
-> Status: Done
+   * Status: Done
 
-> Blog created using wordpress.com
+   * Blog created using wordpress.com
 
-> link: https://itsanopensource.wordpress.com
+   * link: https://itsanopensource.wordpress.com
 
 * Create one organization on GitHub and invite group members
-> Status: Done
+   * Status: Done
 
-> Created organization named as projectreadit
+   * Created organization named as projectreadit
 
-> link: https://github.com/projectreadit
+   * link: https://github.com/projectreadit
 
