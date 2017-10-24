@@ -1,8 +1,9 @@
-## Red Hat Sponsored Project
+## University-outreach Project 2017-18
 
 Project Name: Readit 
 
-Mentors: Chandan Kumar, Amol Kahat, Mrs. Savita Patil
+Red Hat Mentors: Chandan Kumar, Amol Kahat
+Academic Mentor:  Mrs. Savita Patil
 
 Group No.: 04
 
