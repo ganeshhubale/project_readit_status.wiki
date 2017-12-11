@@ -1,22 +1,24 @@
 ## Week 7
- Date: 27/10/2017 to 03/11/2017
-
-## First Interaction
-Date: 15/09/2017
+Date: 27/10/2017 to 03/11/2017
 
 ## Tasks Assigned
 
-* Create your own blog and post whatever you are learning day by day
-   * Status: Done
+* Learn Python by using "Python for you and me" book
+   * Status: In Progress
 
-   * Blog created using wordpress.com
+   * Created game of sticks using python3
 
-   * link: https://itsanopensource.wordpress.com
+   * link: https://github.com/ganeshhubale/game_of_sticks
 
-* Create one organization on GitHub and invite group members
-   * Status: Done
+   * Learned topics from book: 
+      + Strings
+      + Functions
+      + File Handling
+      + Exceptions
+       
+   * link: https://github.com/ganeshhubale/python_programs
 
-   * Created organization named as projectreadit
-
-   * link: https://github.com/projectreadit
-
+* Use GitHub wiki to maitain project activity status report weekly
+  * Status: Done
+   
+  * link: https://github.com/ganeshhubale/project_readit_status/wiki/
